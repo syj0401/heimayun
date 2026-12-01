@@ -1,0 +1,14 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "黑马云音乐主业务模块",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "@ohos/axios": "^2.2.15",
+    "@ohos/imageknife": "^3.2.10",
+    "@pura/harmony-utils": "^1.4.2",
+    "@pura/harmony-dialog": "^1.1.8"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "黑马云音乐主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "黑马云音乐主入口与后台播放能力"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "黑马云音乐"
+    },
+    {
+      "name": "internet_reason",
+      "value": "用于拉取在线音乐检索、封面及歌词数据"
+    },
+    {
+      "name": "bg_running_reason",
+      "value": "用于在应用退至后台或息屏时保持音乐连续播放"
+    }
+  ]
+}
